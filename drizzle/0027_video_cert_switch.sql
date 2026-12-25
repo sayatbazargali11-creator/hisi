@@ -1,0 +1,1 @@
+ALTER TABLE "video_collections" ADD COLUMN "certs" boolean DEFAULT true NOT NULL;

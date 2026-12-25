@@ -1,0 +1,11 @@
+.data
+.env
+.env.*
+!.env.example
+.next
+node_modules
+artifact
+tests
+*.tsbuildinfo
+next-env.d.ts
+public/vendor

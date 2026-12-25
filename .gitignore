@@ -1,0 +1,14 @@
+node_modules/
+.next/
+artifact/dist/
+.data/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+public/__autoplay.js
+# HiSi AI: pdf.js пен OCR файлдары, npm run build кезінде node_modules-тен көшіріледі
+public/vendor/
+.idea/
